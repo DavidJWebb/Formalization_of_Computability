@@ -1,6 +1,6 @@
 # Formalization of Computability Theory
 
-An ongoing effort to formalize computability theory notions involving subsets of ℕ.
+An effort to formalize computability theory notions involving subsets of ℕ. Really no point in continuing, given the strength of autoformalization now, but it was fun at the time!
 
 **Primitive Recursiveness**
 - Filtering for elements meeting a decidable criterion is primitive recursive
